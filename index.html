@@ -132,7 +132,7 @@ a{color:inherit}
 .copy{font:inherit;font-weight:800;font-size:13px;border:0;border-radius:999px;padding:7px 12px;background:var(--lila);color:#fff;cursor:pointer}
 
 /* socials */
-.socials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:620px){.socials{grid-template-columns:1fr}}
 .soc{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .soc:hover{border-color:var(--rosa)}
@@ -167,6 +167,16 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding-bottom:12px}
 .catsrow a{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px;text-decoration:none}
 .catsrow a:hover{border-color:var(--rosa)}
 @media (max-width:480px){.grid.prods{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.prod .tx{padding:10px 12px 12px}.prod h3{font-size:15px}.prod .pedir{font-size:13px;padding:6px 10px}}
+.pedido{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;max-width:440px;margin-top:4px;padding:18px 18px 16px;text-decoration:none;
+  background:var(--paper);border:2px solid var(--lila);border-radius:24px;box-shadow:0 8px 22px color-mix(in srgb,var(--lila) 22%,transparent);transition:transform .15s}
+.pedido:hover{transform:translateY(-2px)}
+.pedido-t{display:flex;flex-direction:column;gap:2px}
+.pedido-t b{font-family:var(--display);font-size:21px;line-height:1.15}
+.pedido-t span{color:var(--muted);font-weight:700;font-size:14px}
+.pedido-pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
+.pedido-pasos li{display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--chip);border-radius:14px;padding:10px 6px;font-weight:800;font-size:13px;line-height:1.25}
+.pedido-pasos i{font-style:normal;font-size:22px}
+.pedido-btn{display:block;width:100%;background:var(--lila);color:#fff;font-weight:800;font-size:16px;padding:12px 18px;border-radius:999px}
 </style>
 
 </head>
@@ -190,14 +200,22 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding-bottom:12px}
       <div><strong>2 tiendas</strong><span>en el C.C. Lago Mall</span></div>
     </div>
     <a class="cta" href="https://wa.me/584246591436?text=Hola%20La%20Vitrina%20%F0%9F%92%96%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" data-goatcounter-click="pedir-whatsapp"><svg><use href="#wa"/></svg>Pedir por WhatsApp</a>
-    <a class="catlink" href="https://themcdm.github.io/precios-la-vitrina/" target="_blank" rel="noopener" data-goatcounter-click="escanear-precios">Escanea un producto y mira su precio →</a>
+    <a class="pedido" href="https://themcdm.github.io/precios-la-vitrina/" target="_blank" rel="noopener" data-goatcounter-click="armar-pedido">
+      <span class="pedido-t"><b>🛍️ Arma tu pedido desde el teléfono</b><span>Más de 800 productos con foto y precio</span></span>
+      <ol class="pedido-pasos">
+        <li><i>🔎</i>Busca o escanea el código</li>
+        <li><i>🛒</i>Agrega al carrito</li>
+        <li><i>💬</i>Envíalo por WhatsApp</li>
+      </ol>
+      <span class="pedido-btn">Ver productos y precios →</span>
+    </a>
     <button class="share" id="share" type="button" data-goatcounter-click="compartir-pagina"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1Z"/></svg><span>Compartir esta página</span></button>
   </header>
 
   <section aria-labelledby="top">
     <div class="sec-head">
       <h2 id="top">Los más vendidos</h2>
-      <p>Lo que más se llevan nuestros clientes en la tienda. Toca “Lo quiero” y nos escribes directo por WhatsApp, o mira todo con precio en la <a href="https://themcdm.github.io/precios-la-vitrina/" target="_blank" rel="noopener" data-goatcounter-click="ver-precios">lista de precios</a>.</p>
+      <p>Lo que más se llevan nuestros clientes en la tienda. Toca “Lo quiero” y nos escribes directo por WhatsApp, o <a href="https://themcdm.github.io/precios-la-vitrina/" target="_blank" rel="noopener" data-goatcounter-click="ver-precios">arma tu pedido con todos los productos</a>.</p>
     </div>
     <div class="grid prods">
       <article class="prod" data-code="Ncalentadores grandes surtidos"><div class="ph"><img src="mas-vendidos/calentadores.jpg" alt="Calentadores de lana con encaje en colores pastel" loading="lazy" width="480" height="480"></div><div class="tx">
@@ -271,7 +289,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding-bottom:12px}
       <div class="num"><code id="tel">0424-6591436</code><button class="copy" id="copy" type="button">Copiar</button></div>
       <a class="btn" target="_blank" rel="noopener" href="https://wa.me/584246591436" data-goatcounter-click="whatsapp"><svg width="18" height="18" style="color:var(--wa)"><use href="#wa"/></svg>Abrir WhatsApp</a>
       <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/VvrvfwmYwjDE8Z8r6" data-goatcounter-click="como-llegar">📍 Cómo llegar</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://themcdm.github.io/precios-la-vitrina/" data-goatcounter-click="escanear-precios">📷 Escanea y ve el precio</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://themcdm.github.io/precios-la-vitrina/" data-goatcounter-click="armar-pedido-visita">🛍️ Arma tu pedido con precios</a>
     </div>
   </section>
 
@@ -280,7 +298,6 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding-bottom:12px}
     <div class="socials">
       <a class="soc" target="_blank" rel="noopener" href="https://www.instagram.com/lavitrinaarteyregalos/" data-goatcounter-click="instagram"><small>Instagram</small><strong>@lavitrinaarteyregalos</strong><em><span data-n="instagram">27,1 mil</span> seguidores</em></a>
       <a class="soc" target="_blank" rel="noopener" href="https://www.tiktok.com/@lavitrina_" data-goatcounter-click="tiktok"><small>TikTok</small><strong>@lavitrina_</strong><em><span data-n="tiktok">61,5 mil</span> seguidores</em></a>
-      <a class="soc" target="_blank" rel="noopener" href="https://linktr.ee/LaVitrinaarteyreagalos" data-goatcounter-click="linktree"><small>Todos los links</small><strong>Linktree</strong><em>linktr.ee</em></a>
     </div>
   </section>
 
