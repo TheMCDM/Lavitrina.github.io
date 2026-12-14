@@ -80,6 +80,10 @@ a{color:inherit}
 .sec-head p a{color:var(--lila);font-weight:800}
 .cta:hover{transform:translateY(-2px)}
 .cta svg{width:22px;height:22px;flex:none}
+.cta-mas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:-4px}
+.cta-mas .cta{font-size:15px;padding:11px 20px}
+.cta-mas .cta svg{width:20px;height:20px}
+.cta.tg{background:#2aabee;color:#fff;box-shadow:0 6px 18px color-mix(in srgb,#2aabee 35%,transparent)}
 
 /* sections */
 .sec-head{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
@@ -181,7 +185,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding-bottom:12px}
 
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol><symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5Z"/></symbol></svg>
 
 <div class="wrap">
   <header class="hero">
@@ -200,6 +204,10 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding-bottom:12px}
       <div><strong>2 tiendas</strong><span>en el C.C. Lago Mall</span></div>
     </div>
     <a class="cta" href="https://wa.me/584246591436?text=Hola%20La%20Vitrina%20%F0%9F%92%96%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" data-goatcounter-click="pedir-whatsapp"><svg><use href="#wa"/></svg>Pedir por WhatsApp</a>
+    <div class="cta-mas">
+      <a class="cta" href="https://whatsapp.com/channel/0029Vb7RMKFB4hdLTnOdSe0P" target="_blank" rel="noopener" data-goatcounter-click="canal-whatsapp-portada"><svg><use href="#wa"/></svg>Canal de WhatsApp</a>
+      <a class="cta tg" href="https://t.me/catalogovitrinaropa" target="_blank" rel="noopener" data-goatcounter-click="telegram-ropa-portada"><svg><use href="#tg"/></svg>Catálogo de ropa en Telegram</a>
+    </div>
     <a class="pedido" href="https://themcdm.github.io/precios-la-vitrina/" target="_blank" rel="noopener" data-goatcounter-click="armar-pedido">
       <span class="pedido-t"><b>🛍️ Arma tu pedido desde el teléfono</b><span>Más de 800 productos con foto y precio</span></span>
       <ol class="pedido-pasos">
